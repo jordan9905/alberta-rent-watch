@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+app/logs/
+app/.cache*.pkl
+~$*
+# Note: unlike the fire project, Dataset/download.csv is small (~0.5 MB) — commit it.

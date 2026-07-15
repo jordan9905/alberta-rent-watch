@@ -1,0 +1,5 @@
+{
+  "name": "Alberta Rent Watch",
+  "command": "python app/server.py",
+  "port": 5000
+}
